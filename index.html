@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harikrishnan | Website Developer & Strategist</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Rajdhani:wght@300;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Stadium Background -->
+    <canvas id="webgl"></canvas>
+
+    <!-- Overlay Noise/Grid -->
+    <div class="overlay-texture"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-code logo-icon"></i> HARIKRISHNAN
+        </div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#about">Profile</a></li>
+                <li><a href="#skills">Stats</a></li>
+                <li><a href="#projects">Highlights</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#philosophy">Strategy</a></li>
+            </ul>
+            <a href="#contact" class="btn-contact">Get in Touch</a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#about">Profile</a>
+        <a href="#skills">Stats</a>
+        <a href="#projects">Highlights</a>
+        <a href="#services">Services</a>
+        <a href="#philosophy">Strategy</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Smooth Scroll Wrapper -->
+    <main class="smooth-wrapper">
+        
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="label-box">
+                        <span class="pulse"></span> LIVE PORTFOLIO
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="block-reveal">HARIKRISHNAN</span>
+                    </h1>
+                    <div class="hero-roles">
+                        <span>Web Developer</span>
+                        <span class="dot"></span>
+                        <span>WordPress</span>
+                        <span class="dot"></span>
+                        <span>SEO Specialist</span>
+                    </div>
+                    <p class="hero-tagline">
+                        Building high-performance digital experiences with the precision of a strategist and the consistency of a test cricketer.
+                    </p>
+                    <div class="scroll-prompt">
+                        <div class="mouse"></div>
+                        <span>SCROLL TO BEGIN</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01</span>
+                    <h2>PLAYER PROFILE</h2>
+                </div>
+                <div class="about-card glass">
+                    <div class="about-grid">
+                        <div class="about-info">
+                            <h3>The Developer</h3>
+                            <p>I am a Website Developer who views code like a pitch—it needs to be prepared perfectly for the game to be played right. With deep expertise in <strong>WordPress, WooCommerce, and Technical SEO</strong>, I build platforms that don't just look good but perform exceptionally under high traffic.</p>
+                            <p>From configuring complex cPanel environments to optimizing Core Web Vitals, I handle the technical heavy lifting so businesses can focus on scoring runs.</p>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat-box">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>Clean Code</span>
+                            </div>
+                            <div class="stat-box">
+                                <i class="fas fa-rocket"></i>
+                                <span>Fast Load</span>
+                            </div>
+                            <div class="stat-box">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Secure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02</span>
+                    <h2>SKILL SET</h2>
+                </div>
+                <div class="skills-wrapper">
+                    <div class="skill-category">
+                        <h3>Frontend & Core</h3>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>HTML5 / CSS3</span><span>95%</span></div>
+                                <div class="progress"><div class="bar" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>JavaScript (ES6+)</span><span>85%</span></div>
+                                <div class="progress"><div class="bar" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>CMS & E-Commerce</h3>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>WordPress / Elementor</span><span>98%</span></div>
+                                <div class="progress"><div class="bar" style="width: 98%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>WooCommerce</span><span>90%</span></div>
+                                <div class="progress"><div class="bar" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Tech & Strategy</h3>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>SEO (RankMath/Yoast)</span><span>92%</span></div>
+                                <div class="progress"><div class="bar" style="width: 92%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>cPanel & Hosting</span><span>88%</span></div>
+                                <div class="progress"><div class="bar" style="width: 88%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03</span>
+                    <h2>MATCH HIGHLIGHTS</h2>
+                </div>
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <article class="project-card glass">
+                        <div class="card-content">
+                            <div class="card-meta">Real Estate</div>
+                            <h3>Goodwill Homes</h3>
+                            <p>A structured property listing platform focusing on user journey and lead generation. Implemented advanced filtering and SEO schemas.</p>
+                            <div class="tech-tags">
+                                <span>WordPress</span><span>Elementor</span><span>SEO</span>
+                            </div>
+                            <a href="https://goodwillhomes.org.in" target="_blank" class="btn-link">Visit Stadium <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass">
+                        <div class="card-content">
+                            <div class="card-meta">E-Commerce</div>
+                            <h3>Gramasanthai</h3>
+                            <p>A full-featured online store for organic village products. Includes payment gateway integration, inventory management, and speed optimization.</p>
+                            <div class="tech-tags">
+                                <span>WooCommerce</span><span>Payment Gateway</span>
+                            </div>
+                            <a href="https://gramasanthai.com" target="_blank" class="btn-link">Visit Stadium <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass">
+                        <div class="card-content">
+                            <div class="card-meta">Media & Blog</div>
+                            <h3>Funntastic</h3>
+                            <p>High-traffic entertainment portal optimized for ad revenue and reader retention. Focus on Core Web Vitals and mobile responsiveness.</p>
+                            <div class="tech-tags">
+                                <span>AdSense</span><span>Speed Opt</span>
+                            </div>
+                            <a href="https://funntastic.in" target="_blank" class="btn-link">Visit Stadium <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+<section id="services" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">04</span>
+            <h2>SERVICES</h2>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card glass">
+                <div class="icon-box">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Website Development</h3>
+                <p>
+                    Custom-built, responsive websites crafted with performance,
+                    accessibility, and scalability in mind — just like building a solid innings.
+                </p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="icon-box">
+                    <i class="fab fa-wordpress"></i>
+                </div>
+                <h3>WordPress Customization</h3>
+                <p>
+                    Advanced WordPress solutions including custom themes, plugin integrations,
+                    and Elementor-based builds tailored to business goals.
+                </p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="icon-box">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>SEO Optimization</h3>
+                <p>
+                    Technical SEO, on-page optimization, schema setup, and Core Web Vitals
+                    improvements to help your site rank consistently.
+                </p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="icon-box">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <h3>WooCommerce Development</h3>
+                <p>
+                    Complete eCommerce setup including payment gateways, product flows,
+                    checkout optimization, and conversion-focused UX.
+                </p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="icon-box">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3>Hosting & Deployment</h3>
+                <p>
+                    End-to-end server management — cPanel, DNS, SSL, migrations,
+                    and production-ready deployments.
+                </p>
+            </div>
+
+            <div class="service-card glass">
+                <div class="icon-box">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h3>Performance & Security</h3>
+                <p>
+                    Speed optimization, caching, image optimization, and security hardening
+                    to keep your site match-fit at all times.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <!-- Philosophy Section -->
+        <section id="philosophy" class="section alt-bg">
+            <div class="container">
+                <div class="philosophy-content">
+                    <h2>"Cricket is played in the mind. So is Development."</h2>
+                    <div class="philo-grid">
+                        <div class="philo-point">
+                            <i class="fas fa-chess-board"></i>
+                            <h5>Strategy First</h5>
+                            <p>Analyzing the requirements before writing code, just like reading the pitch before batting.</p>
+                        </div>
+                        <div class="philo-point">
+                            <i class="fas fa-sync-alt"></i>
+                            <h5>Consistency</h5>
+                            <p>Delivering high-quality code every single time, not just hitting boundaries occasionally.</p>
+                        </div>
+                        <div class="philo-point">
+                            <i class="fas fa-users"></i>
+                            <h5>Team Player</h5>
+                            <p>Communication is key. I work seamlessly with designers and stakeholders.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container contact-container">
+                <div class="contact-left">
+                    <h2>READY TO START THE INNINGS?</h2>
+                    <p>Let's collaborate to build a digital experience that stands the test of time.</p>
+                    <div class="contact-details">
+                        <div class="c-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>harikrishnangvp@gmail.com</span>
+                        </div>
+                        <div class="c-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Available Remote Worldwide</span>
+                        </div>
+                    </div>
+                    <div class="social-icons">
+    <a href="https://www.linkedin.com/in/ahkrish" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://github.com/ahkrish" target="_blank" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+    </a>
+</div>
+
+
+                </div>
+                <div class="contact-right">
+                    <form class="glass-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Project Brief</label>
+                            <textarea rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 Harikrishnan. Web Developer.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts -->
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis for Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
